@@ -1,0 +1,29 @@
+# Steve Spencer's blog
+
+The sources of my blog: Markdown posts and a few templates, built into a website by GitHub Pages.
+
+## How it's built
+
+GitHub Pages builds it on every push to `main`, with its own pipeline (the `github-pages` gem: Jekyll 3.10, kramdown, and the jekyll-feed, jekyll-seo-tag and jekyll-sitemap plugins). There is no GitHub Action and no theme.
+
+- `_posts/`: one Markdown file per post, named `<date>-<slug>.md`; it becomes `/<year>/<month>/<day>/<slug>/`. The weekly "Made this week" posts are written there by `publish_site.py` in the what-i-built repo, never by hand.
+- `_layouts/`: `default.html` (the page, with the About line in the footer) and `post.html` (dates, title, the series line, then the post).
+- `index.html`: the home page, every post newest first.
+- `assets/style.css`: the whole look (Jost headings, Georgia text, navy ink); `assets/<week>/`: each week's images.
+- `_config.yml`: the site's title, address and plugins.
+
+To build it locally, with the same gems GitHub uses: `bundle exec jekyll build --safe` (the site lands in `_site/`), or `bundle exec jekyll serve` to preview at http://localhost:4000.
+
+A post with `draft: true` in its front matter shows a "DRAFT, not cleared" banner and asks search engines not to index it. Remove the line (by re-running `publish_site.py` without `--draft`) once the week is cleared.
+
+## Putting it online
+
+1. On GitHub, create a new **public** repository named `supersteves.github.io`.
+2. Push this repository to it: `git remote add origin git@github.com:supersteves/supersteves.github.io.git`, then `git push -u origin main`.
+3. In the repository's Settings, under Pages, set the source to "Deploy from a branch", branch `main`, folder `/ (root)`. The site appears at `https://supersteves.github.io` (then `https://www.steve-spencer.com`, from the `CNAME` file, once DNS points there) a minute or two later.
+
+Your own domain later: add a `CNAME` file holding the domain (e.g. `blog.example.com`), point the domain's DNS at GitHub Pages as its docs describe, and change `url` in `_config.yml` to match.
+
+## Posts
+
+Posts arrive only through `publish_site.py` in the private what-i-built repo, and only once a week is cleared. Drafts are never committed here.

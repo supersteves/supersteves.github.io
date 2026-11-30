@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en-GB' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if page.draft %}<meta name="robots" content="noindex">{% endif %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;700&amp;display=swap">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% seo %}
+  {% feed_meta %}
+</head>
+<body>
+  <header class="site-head">
+    <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  </header>
+  <main class="page">
+{{ content }}
+  </main>
+  <footer class="site-foot">
+    <p><em>Steve Spencer is CTO at Visokio, where he builds Omniscope's AI features with a team of people and agents. <a href="https://www.linkedin.com/in/stevespencer/">Connect on LinkedIn</a>.</em></p>
+    <p class="small"><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></p>
+  </footer>
+</body>
+</html>

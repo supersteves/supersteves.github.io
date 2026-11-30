@@ -1,0 +1,31 @@
+# Steve Spencer's blog, built by GitHub Pages (the github-pages gem: Jekyll 3.10, kramdown).
+title: Steve Spencer
+description: "Made this week: what Steve Spencer builds, week by week, with his agents."
+author: Steve Spencer
+lang: en-GB
+# The site's address: the custom domain in CNAME.
+url: "https://www.steve-spencer.com"
+baseurl: ""
+
+timezone: Europe/London
+permalink: /:year/:month/:day/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+social:
+  name: Steve Spencer
+  links:
+    - https://www.linkedin.com/in/stevespencer/
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
