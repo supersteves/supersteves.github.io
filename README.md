@@ -20,7 +20,7 @@ A post with `draft: true` in its front matter shows a "DRAFT, not cleared" banne
 
 1. On GitHub, create a new **public** repository named `supersteves.github.io`.
 2. Push this repository to it: `git remote add origin git@github.com:supersteves/supersteves.github.io.git`, then `git push -u origin main`.
-3. In the repository's Settings, under Pages, set the source to "Deploy from a branch", branch `main`, folder `/ (root)`. The site appears at `https://supersteves.github.io` (then `https://www.steve-spencer.com`, from the `CNAME` file, once DNS points there) a minute or two later.
+3. In the repository's Settings, under Pages, set the source to "Deploy from a branch", branch `main`, folder `/ (root)`. The site appears at `https://supersteves.github.io` (then `https://steve-spencer.com`, from the `CNAME` file, once DNS points there) a minute or two later.
 
 Your own domain later: add a `CNAME` file holding the domain (e.g. `blog.example.com`), point the domain's DNS at GitHub Pages as its docs describe, and change `url` in `_config.yml` to match.
 
