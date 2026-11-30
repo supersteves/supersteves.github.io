@@ -7,14 +7,14 @@ The sources of my blog: Markdown posts and a few templates, built into a website
 GitHub Pages builds it on every push to `main`, with its own pipeline (the `github-pages` gem: Jekyll 3.10, kramdown, and the jekyll-feed, jekyll-seo-tag and jekyll-sitemap plugins). There is no GitHub Action and no theme.
 
 - `_posts/`: one Markdown file per post, named `<date>-<slug>.md`; it becomes `/<year>/<month>/<day>/<slug>/`. The weekly "Made this week" posts are written there by `publish_site.py` in the what-i-built repo, never by hand.
-- `_layouts/`: `default.html` (the page, with the About line in the footer) and `post.html` (dates, title, the series line, then the post).
-- `index.html`: the home page, every post newest first.
-- `assets/style.css`: the whole look (Jost headings, Georgia text, navy ink); `assets/<week>/`: each week's images.
+- `_layouts/`: `default.html` (the page, with the About line, portrait and a "Friends:" line in the footer) and `post.html` (the strip with the walking figure, the dates as a kicker, the title, the series line, the top picture, then the post). The pieces they share are in `_includes/`.
+- `index.html`: the home page: the "Made this week" cover with the walking figure, the latest week as the cover story, earlier weeks as cards. It reads each post's `dates`, `lead`, `also`, `thumbnail` and `excerpt`, which `publish_site.py` writes into its front matter; a week with no `thumbnail` shows the two robots instead.
+- `assets/style.css`: the whole look (Newsreader throughout, a light-italic reddy-orange title, navy ink and blue links on cream paper); `assets/character/`: the walking figure, the robots and the portrait; `assets/<week>/`: each week's images.
 - `_config.yml`: the site's title, address and plugins.
 
 To build it locally, with the same gems GitHub uses: `bundle exec jekyll build --safe` (the site lands in `_site/`), or `bundle exec jekyll serve` to preview at http://localhost:4000.
 
-A post with `draft: true` in its front matter shows a "DRAFT, not cleared" banner and asks search engines not to index it. Remove the line (by re-running `publish_site.py` without `--draft`) once the week is cleared.
+A post with `draft: true` in its front matter shows a "DRAFT, not cleared" banner (and a Draft tag on the home page) and asks search engines not to index it. Remove the line (by re-running `publish_site.py` without `--draft`) once the week is cleared.
 
 ## Putting it online
 

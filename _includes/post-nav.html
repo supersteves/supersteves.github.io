@@ -1,0 +1,13 @@
+{% comment %} Previous and next post at the foot of a post, from Jekyll's page.previous / page.next (posts by date):
+   the earlier one on the left, the later one on the right, each its dates and its lead. A monthly episode shows
+   "October 2026 · Made this month" where a week shows its dates. The first and last post show only the one that
+   exists. {% endcomment %}{% if page.previous or page.next %}
+  <nav class="post-nav" aria-label="Earlier and later posts">
+{% for p in (1..2) %}{% if forloop.first %}{% assign n = page.previous %}{% assign side = "prev" %}{% else %}{% assign n = page.next %}{% assign side = "next" %}{% endif %}{% if n %}
+    <a class="pn pn-{{ side }}" href="{{ n.url | relative_url }}" rel="{{ side }}">
+      <span class="pn-label">{% if side == "prev" %}&larr;&nbsp;Earlier{% else %}Later&nbsp;&rarr;{% endif %}</span>
+      <span class="pn-date">{{ n.dates | replace: '-', '–' }}{% if n.period == 'month' %} &middot; Made this month{% endif %}</span>
+      <span class="pn-lead">{{ n.lead | default: n.title }}</span>
+    </a>{% endif %}{% endfor %}
+  </nav>
+{% endif %}

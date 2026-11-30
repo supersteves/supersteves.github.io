@@ -1,12 +1,17 @@
 ---
 layout: default
 ---
-<article class="post">
+{% assign first = content | split: '</p>' | first %}{% if first contains '<img' %}{% assign hero = first | append: '</p>' %}{% assign body = content | remove_first: hero %}{% else %}{% assign hero = nil %}{% assign body = content %}{% endif %}
+{% include site-head.html %}
+<main class="post">
+<article>
   {% if page.draft %}<p class="draft-banner">DRAFT, not cleared</p>{% endif %}
-  <p class="dates"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.dates }}</time></p>
-  <h1 class="title">{{ page.heading | default: page.title }}</h1>
-  {% if page.description %}<p class="standfirst">{{ page.description }}</p>{% endif %}
+  {% include post-head.html %}
+  {% if hero %}<figure class="hero">{{ hero | remove: '<p>' | remove: '</p>' }}</figure>{% endif %}
   <div class="body">
-{{ content }}
+{{ body }}
   </div>
+  {% if page.linkedin %}<p class="discuss"><a href="{{ page.linkedin }}">Discuss this week on LinkedIn&nbsp;&rarr;</a></p>{% endif %}
 </article>
+{% include post-nav.html %}
+</main>

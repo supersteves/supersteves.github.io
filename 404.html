@@ -3,5 +3,8 @@ layout: default
 title: Not found
 permalink: /404.html
 ---
-<h1 class="title">Not found</h1>
-<p>There's nothing at this address. <a href="{{ '/' | relative_url }}">Back to the posts</a>.</p>
+{% include site-head.html %}
+<main class="post">
+  <header class="post-head"><h1 class="title">Not found</h1></header>
+  <div class="body"><p>There is nothing at this address. <a href="{{ '/' | relative_url }}">Back to the posts</a>.</p></div>
+</main>

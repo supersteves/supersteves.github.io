@@ -1,0 +1,1 @@
+{% assign tag = include.tag | default: "p" %}<{{ tag }} class="date date-{{ include.size }}"><time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.dates | replace: '-', '–' }}</time>{% if include.post.draft %} <span class="draft-tag">Draft</span>{% endif %}</{{ tag }}>

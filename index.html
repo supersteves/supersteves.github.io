@@ -1,16 +1,63 @@
 ---
 layout: default
 ---
-<section class="home">
-  {% if site.posts.size == 0 %}<p>Made this week: what I build, week by week, with my agents. The first posts are on their way.</p>{% endif %}
-  <ul class="post-list">
-    {% for post in site.posts %}
-    <li>
-      <a class="post-link" href="{{ post.url | relative_url }}">
-        <span class="dates">{{ post.heading | default: "Made this week" }}, {{ post.dates }}{% if post.draft %} <span class="draft-tag">Draft</span>{% endif %}</span>
-        <span class="name">{{ post.lead | default: post.title }}</span>
-      </a>
+{% include home-head.html %}
+{% comment %} The latest post is the cover story, the next six are cards ("Earlier weeks"), everything older is the
+   archive: one heading per month (the month of the post's date), one line per post. {% endcomment %}
+{% assign cards = 6 %}{% assign last_card = cards | plus: 1 %}{% assign archive_from = cards | plus: 2 %}
+<main class="home">
+{% if site.posts.size == 0 %}
+  <p class="empty">The first posts are on their way.</p>
+{% endif %}
+{% for post in site.posts %}{% assign lead = post.lead | default: post.title %}
+{% if forloop.first %}
+  <article class="cover-story">
+    <a class="pic cs-pic" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">{% include pic.html src=post.thumbnail %}</a>
+    <div class="cs-words">
+      {% include date.html post=post size="big" %}
+      <h2 class="cs-lead"><a href="{{ post.url | relative_url }}">{{ lead }}</a></h2>
+      {% if post.excerpt %}<p class="cs-ex">{{ post.excerpt | strip_html | truncatewords: 46 | escape }}</p>{% endif %}
+      {% if post.also and post.also.size > 0 %}<p class="cs-also"><span>Also this {% if post.period == 'month' %}month{% else %}week{% endif %}:</span> {{ post.also | join: '; ' | escape }}.</p>{% endif %}
+      <p class="cs-read"><a href="{{ post.url | relative_url }}">Read&nbsp;&rarr;</a></p>
+    </div>
+  </article>
+{% unless forloop.last %}
+  <h2 class="earlier">Earlier weeks</h2>
+  <ol class="weeks">
+{% endunless %}
+{% elsif forloop.index < archive_from %}
+    <li class="week">
+      <a class="pic wk-pic" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">{% include pic.html src=post.thumbnail %}</a>
+      <div class="wk-words">
+        {% include date.html post=post size="small" %}
+        <h3 class="wk-lead"><a href="{{ post.url | relative_url }}">{{ lead }}</a></h3>
+        {% if post.excerpt %}<p class="wk-ex">{{ post.excerpt | strip_html | truncatewords: 30 | escape }}</p>{% endif %}
+      </div>
     </li>
-    {% endfor %}
-  </ul>
-</section>
+{% if forloop.last or forloop.index == last_card %}
+  </ol>
+{% endif %}
+{% else %}{% assign month = post.date | date: "%B %Y" %}
+{% if forloop.index == archive_from %}
+  <section class="archive" aria-labelledby="archive-h">
+  <h2 class="earlier" id="archive-h">Archive</h2>
+{% endif %}
+{% if month != prev_month %}{% unless forloop.index == archive_from %}
+    </ol></div>
+{% endunless %}
+    <div class="arch-month">
+    <h3 class="arch-head">{{ post.date | date: "%B" }} <span>{{ post.date | date: "%Y" }}</span></h3>
+    <ol class="arch-list">
+{% assign prev_month = month %}{% endif %}
+{% if post.period == 'month' %}
+      <li class="arch-item is-month"><span class="arch-date">Made this month</span><a class="arch-lead" href="{{ post.url | relative_url }}">{{ lead }}</a></li>
+{% else %}{% assign wa = post.week | date: "%-d" %}{% assign wam = post.week | date: "%b" %}{% assign wb = post.date | date: "%-d" %}{% assign wbm = post.date | date: "%b" %}
+      <li class="arch-item"><time class="arch-date" datetime="{{ post.date | date_to_xmlschema }}">{{ wa }}{% if wam != wbm %} {{ wam }}{% endif %}–{{ wb }} {{ wbm }}</time><a class="arch-lead" href="{{ post.url | relative_url }}">{{ lead }}</a></li>
+{% endif %}
+{% if forloop.last %}
+    </ol></div>
+  </section>
+{% endif %}
+{% endif %}
+{% endfor %}
+</main>
