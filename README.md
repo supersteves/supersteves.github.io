@@ -1,5 +1,7 @@
 # Steve Spencer's blog
 
+**Read it at [steve-spencer.com](https://steve-spencer.com/).**
+
 The sources of my blog: Markdown posts and a few templates, built into a website by GitHub Pages.
 
 ## How it's built
