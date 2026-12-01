@@ -13,6 +13,7 @@ also:
 thumbnail: "/assets/2026-11-23/hero.jpg"
 excerpt: "I wanted a cleverer coding model on my laptop that was still usably fast. Of the open models that run well enough on it, a MacBook Pro, to drive a coding agent, I'd been using two from Qwen, named for their size in billions of parameters. The 35B is quick because it uses only a small part of itself for each word it writes. For coding I want the 27B, which is cleverer, but on my laptop it runs at about a quarter of the speed. \"What I actually yearn for is 27B's intelligence, faster,\" I wrote to an agent on Wednesday, the day I read about Inkling 2 Mini, which Thinking Machines had released the Friday before. They say it's built to fit on a laptop, and that it runs the middle half of its layers three times for every word it writes, so it does more thinking without being any bigger. Artificial Analysis, who benchmark models independently, rate it level with the 27B."
 description: "Each week I build things I want, things my work needs, and fixes for things that annoy me, often in the evenings and at weekends. This is what came out of this one."
+linkedin: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533484177166344192/"
 ---
 
 ![A small, quick robot lapping a big, slow one on my laptop, on a train]({{ "/assets/2026-11-23/hero.jpg" | relative_url }})
