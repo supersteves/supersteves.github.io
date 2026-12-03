@@ -59,6 +59,7 @@ main { display: block; }
   align-items: start; }
 .wk-lead { margin: 6px 0 8px; font: 500 27px/1.18 var(--serif); letter-spacing: -.01em; text-wrap: balance; }
 .wk-ex { margin: 0; font-size: 17px; line-height: 1.5; color: var(--soft); max-width: 40em; }
+.wk-also { margin: 6px 0 0; font-size: 15px; line-height: 1.45; color: var(--soft); max-width: 40em; }
 
 /* ---- Footer ---- */
 /* The footer and its rule are exactly as wide as the page above them: the 1040 px home content (cover, cards,
@@ -96,7 +97,8 @@ main { display: block; }
   .earlier { margin-top: 44px; }
   .week { grid-template-columns: 108px 1fr; gap: 16px; padding: 20px 0; }
   .wk-lead { font-size: 20px; margin: 4px 0 6px; }
-  .wk-ex { font-size: 15px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+  .wk-ex { font-size: 15px; }
+  .wk-also { font-size: 14px; }
   .colophon { margin: 32px 20px 0; padding-bottom: 40px; }
   .colophon .colophon-friends { font-size: 14.5px; }
   .avatar { width: 52px; height: 52px; }

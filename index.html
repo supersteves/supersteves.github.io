@@ -16,8 +16,8 @@ layout: default
     <div class="cs-words">
       {% include date.html post=post size="big" %}
       <h2 class="cs-lead"><a href="{{ post.url | relative_url }}">{{ lead }}</a></h2>
-      {% if post.excerpt %}<p class="cs-ex">{{ post.excerpt | strip_html | truncatewords: 46 | escape }}</p>{% endif %}
-      {% if post.also and post.also.size > 0 %}<p class="cs-also"><span>Also this {% if post.period == 'month' %}month{% else %}week{% endif %}:</span> {{ post.also | join: '; ' | escape }}.</p>{% endif %}
+      {% if post.excerpt %}{% include excerpt.html text=post.excerpt words=46 %}<p class="cs-ex">{{ ex | escape }}</p>{% endif %}
+      {% if post.also and post.also.size > 0 %}<p class="cs-also"><span>Also this {% if post.period == 'month' %}month{% else %}week{% endif %}:</span> {{ post.also | join: ' · ' | escape }}</p>{% endif %}
       <p class="cs-read"><a href="{{ post.url | relative_url }}">Read&nbsp;&rarr;</a></p>
     </div>
   </article>
@@ -31,7 +31,8 @@ layout: default
       <div class="wk-words">
         {% include date.html post=post size="small" %}
         <h3 class="wk-lead"><a href="{{ post.url | relative_url }}">{{ lead }}</a></h3>
-        {% if post.excerpt %}<p class="wk-ex">{{ post.excerpt | strip_html | truncatewords: 30 | escape }}</p>{% endif %}
+        {% if post.excerpt %}{% include excerpt.html text=post.excerpt words=24 %}<p class="wk-ex">{{ ex | escape }}</p>{% endif %}
+        {% if post.also and post.also.size > 0 %}<p class="wk-also">Also: {{ post.also | join: ' · ' | escape }}</p>{% endif %}
       </div>
     </li>
 {% if forloop.last or forloop.index == last_card %}
