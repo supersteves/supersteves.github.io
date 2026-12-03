@@ -50,6 +50,11 @@ That evening Wax took its first task from start to finish. It worked, but nothin
 
 Anyhow, now that it had actually thought about it, I was minded to go with all of its suggestions. I also asked whether we could simplify it and have it all happen automatically.
 
+![Wax's start page: a box asking what you'd like to change, a Start button, and a choice of Claude, Codex or OpenCode as the agent]({{ "/assets/2026-11-09/wax-home.png" | relative_url }})
+
+_Wax's start page as it is now: describe the change, pick an agent, press Start_
+{: .caption}
+
 The company blog has the fuller story of Wax: [The feature request that arrives as a working prototype](https://visokio.com/2026/11/21/the-feature-request-that-arrives-as-a-working-prototype/).
 
 ## I can now talk to Claude from my phone, and it talks back

@@ -40,6 +40,11 @@ So far there are demos on the UK law on stamp taxes and a museum's photo collect
 
 What we really want is for the AI to figure out how to solve the problem, and which tools to use, from the kind of question a user would normally ask. None of this is in a release yet.
 
+![Omniscope answering a question about travel guides: Marrakech has the best street food of the places visited, and Hanoi is the one to try next]({{ "/assets/2026-11-16/travel-guides-answer.jpg" | relative_url }})
+
+_Another demo, on travel guides: asked which of the places we'd visited has the best street food, it picks Marrakech, and suggests Hanoi next_
+{: .caption}
+
 ## Opening Wax to everyone at Visokio
 
 On Monday I opened **Wax** to everyone at [Visokio](https://visokio.com/). Wax, which [I wrote about last week]({{ '/2026/11/15/made-this-week/' | relative_url }}), lets colleagues who don't write code change Omniscope by chatting with an agent. Now it had to work for lots of people, developers and non-developers alike, so everyone has a role: Member, Developer or Admin, and only an Admin can change roles.
