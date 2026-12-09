@@ -80,3 +80,15 @@ That left Graph Explorer, the web page Microsoft gives developers for trying out
 ```
 
 [Microsoft's reference](https://learn.microsoft.com/en-us/graph/api/resources/signinpreferences?view=graph-rest-beta) says that value is ignored when Microsoft picks the method itself, as it was doing here. Deleting the authenticator then needed a fresh sign-in with the authenticator I'd deleted from my phone. A text message got me in, once I'd found where to switch texts on as a way to sign in. By then I was about an hour and a half in.
+
+## Also on the go
+
+- **Wax**, [my app for changing Omniscope by chat](https://visokio.com/2026/11/21/the-feature-request-that-arrives-as-a-working-prototype/), can now push a task's work to its branch. I'd held that back at first, which now feels _"overly cautious"_.
+- **Omniscope's AI**, four of them in our latest [canary build](https://visokio.com/omniscope/?b=2026-2-Staging/Canary2026-11-27):
+  - **Report Ninja 2**: you edit a report's views, filters and colours by chatting to it, and this week Workflow Ninja got its report tools too.
+  - **Longer Ninja chats**: long conversations compact themselves, with a marker.
+  - **Custom Apps**: you build an app on your data by chatting with the App Ninja. It and Wax now share what each has learnt about building things by chat.
+  - **Voice in our AI chats**: dictation, reading aloud and hands-free conversation.
+  - Not in the canary yet: a design for sharing one server fairly between many AI agents, whose simulation drops each request into a bucket as a chip.
+- **Our GPU rigs**: I had my agents analyse how we actually use them, and what it costs us. Each status page now turns that into advice, saying switch now when a better GPU has come free, or let yours go when nobody's used it for a while. There's a hard cap per hour, too.
+- **A coding agent on my laptop**: something I'd love. Streaming a bigger model from the SSD would be too slow. Qwen4, squeezed to fit in memory, should be quick enough. Not tried yet.
