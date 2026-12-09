@@ -228,3 +228,9 @@ h1.title { margin: 0 0 22px; font: italic 300 92px/.96 var(--serif); letter-spac
   .is-month .arch-date { font-size: 15.5px; }
   .is-month .arch-date::before { width: 12px; margin-right: 6px; }
 }
+
+/* Code and quoted error messages in a post (first used 30 Nov-6 Dec, the Microsoft item): wrap inside the column
+   instead of running off a phone's screen. */
+.body pre { margin: 0 0 1em; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 15px; line-height: 1.5; }
+.body pre code { font-size: inherit; }
+.body code { overflow-wrap: anywhere; }
