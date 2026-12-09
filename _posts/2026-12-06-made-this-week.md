@@ -13,6 +13,7 @@ also:
 thumbnail: "/assets/2026-11-30/hero.jpg"
 excerpt: "By Tuesday morning I'd used 95% of my Claude subscription's weekly allowance. It didn't reset until 9pm. So I asked my agents to pause at their next clean break, and said I'd resume in the evening. For the rest of the day my sessions could talk, but they weren't going to build anything."
 description: "I love building, fixing and improving things, at work and at home, and I can't get enough of it. This is what I made this week."
+linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7536311502526599168/"
 ---
 
 ![A giant fuel gauge, its needle on empty, while I pour the last drops from a can into a little silver robot's tank]({{ "/assets/2026-11-30/hero.jpg" | relative_url }})
