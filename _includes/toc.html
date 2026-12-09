@@ -1,0 +1,10 @@
+{% comment %} The post's stories at the top, one line each, linked to their headings: read from the rendered body's
+   h2s and the ids kramdown gave them, so it always matches the post. "This month" on a monthly episode. Shown only
+   when there are two stories or more. "Since last time" (one-line follow-ups) is a section, not a story, so it isn't listed. {% endcomment %}{% assign parts = include.html | split: '<h2 id="' %}{% if parts.size > 2 %}
+  <nav class="toc" aria-label="Stories in this post">
+    <p class="toc-label">This {% if page.period == 'month' %}month{% else %}week{% endif %}</p>
+    <ol class="toc-list">
+{% for part in parts offset: 1 %}{% assign id = part | split: '"' | first %}{% assign words = part | split: '</h2>' | first | remove_first: id | remove_first: '">' | strip_html | strip %}{% unless words == "Since last time" %}      <li><a href="#{{ id }}">{{ words }}</a></li>
+{% endunless %}{% endfor %}    </ol>
+  </nav>
+{% endif %}

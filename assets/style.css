@@ -78,6 +78,7 @@ main { display: block; }
 .colophon-line a { color: inherit; text-decoration-thickness: 1px;
   text-decoration-color: color-mix(in srgb, var(--soft) 40%, transparent); }
 .colophon-line a:hover { text-decoration-color: currentColor; }
+.colophon-line a { white-space: nowrap; }
 .avatar { flex: none; width: 64px; height: 64px; border-radius: 50%; }
 
 @media (max-width: 700px) {
@@ -172,7 +173,7 @@ h1.title { margin: 0 0 22px; font: italic 300 92px/.96 var(--serif); letter-spac
 }
 
 /* A link to the week's LinkedIn post, where the conversation happens (no comments on the site). */
-.post .discuss{max-width:700px;margin:2.4em auto 0;font-size:1.05em;font-style:italic}
+.post .discuss{max-width:700px;margin:.2em auto 0;font-size:1.05em;font-style:italic}
 
 /* Earlier and later posts at the foot of a post (after the body and the LinkedIn line, before the author note):
    the earlier on the left, the later on the right, each a label, its dates in the kicker's small caps and its
@@ -234,3 +235,26 @@ h1.title { margin: 0 0 22px; font: italic 300 92px/.96 var(--serif); letter-spac
 .body pre { margin: 0 0 1em; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 15px; line-height: 1.5; }
 .body pre code { font-size: inherit; }
 .body code { overflow-wrap: anywhere; }
+
+/* The post's stories at the top, under the series line: a small-caps label in the kicker's orange, then one line
+   per story linked to its heading, each led by the kicker's short orange rule. Quiet: ink, not link blue, with the
+   headlines' faint orange underline. */
+.toc { max-width: 700px; margin: 0 auto 4px; padding-top: 14px; border-top: 1px solid var(--rule); }
+.toc-label { margin: 0 0 8px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; font-weight: 600;
+  color: var(--accent-text); }
+.toc-list { list-style: none; margin: 0; padding: 0; }
+.toc-list li { position: relative; margin: 0 0 5px; padding-left: 26px; font-size: 18px; line-height: 1.4;
+  text-wrap: pretty; }
+.toc-list li::before { content: ""; position: absolute; left: 0; top: .72em; width: 14px; border-top: 2px solid var(--accent); }
+.toc-list a { color: var(--ink); text-decoration-thickness: 1px;
+  text-decoration-color: color-mix(in srgb, var(--accent) 55%, transparent); }
+.toc-list a:hover { color: var(--link); text-decoration-color: var(--link); }
+/* A plain page's title (e.g. "How these posts are made"): the post title's face, a size down, as it is longer. */
+h1.title-page { font-size: 72px; }
+/* A plain page's footer is as wide as its reading column, like a post's. */
+.is-page .colophon { --col: 700px; }
+@media (max-width: 700px) {
+  .toc-list li { font-size: 16.5px; padding-left: 20px; }
+  .toc-list li::before { width: 11px; }
+  h1.title-page { font-size: 46px; }
+}

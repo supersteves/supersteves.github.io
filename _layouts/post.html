@@ -7,6 +7,7 @@ layout: default
 <article>
   {% if page.draft %}<p class="draft-banner">DRAFT, not cleared</p>{% endif %}
   {% include post-head.html %}
+  {% include toc.html html=body %}
   {% if hero %}<figure class="hero">{{ hero | remove: '<p>' | remove: '</p>' }}</figure>{% endif %}
   <div class="body">
 {{ body }}
