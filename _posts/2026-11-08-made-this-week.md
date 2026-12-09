@@ -54,7 +54,7 @@ The first try was on Google Cloud, where WSL2 (the Linux layer the sandbox uses 
 
 ## A map of all my open work
 
-I have a lot of threads and open branches, and ideas were coming in faster than I could track them. I wanted to talk through how they all interrelate, and what order to do them in. So I had my secretary agent (a Claude session I keep open for anything that has no session of its own) write every piece of open work down in one place, along with what each one depends on.
+I have a lot of threads and open branches, and ideas were coming in faster than I could track them (in October I [charted the pile of open sessions](https://visokio.com/2026/10/02/drinking-from-the-ai-firehose/) for the company blog). I wanted to talk through how they all interrelate, and what order to do them in. So I had my secretary agent (a Claude session I keep open for anything that has no session of its own) write every piece of open work down in one place, along with what each one depends on.
 
 The document was very good. But it had a huge diagram which needs a big screen to see, and no way to drill into a connection and see the reason for it. I wanted something more interactive, so another agent turned it into an Omniscope report. My verdict on an early version:
 

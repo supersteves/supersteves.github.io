@@ -50,3 +50,5 @@ _Another demo, on travel guides: asked which of the places we'd visited has the 
 On Monday I opened **Wax** to everyone at [Visokio](https://visokio.com/). Wax, which [I wrote about last week]({{ '/2026/11/15/made-this-week/' | relative_url }}), lets colleagues who don't write code change Omniscope by chatting with an agent. Now it had to work for lots of people, developers and non-developers alike, so everyone has a role: Member, Developer or Admin, and only an Admin can change roles.
 
 At the end of the week I demoed it in stand-up. It's pretty cool, and it went down very well. That felt like a good point to pause development and let the team use it.
+
+On Saturday my article about Wax went out on the company blog: [The feature request that arrives as a working prototype](https://visokio.com/2026/11/21/the-feature-request-that-arrives-as-a-working-prototype/).
