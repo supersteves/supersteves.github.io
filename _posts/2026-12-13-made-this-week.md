@@ -13,6 +13,7 @@ also:
 thumbnail: "/assets/2026-12-07/hero.jpg"
 excerpt: "Workflow Ninja is the AI assistant in Omniscope that builds a data workflow from what you ask for. It picks the blocks, sets their options and wires them together. Building a demo, an agent using its tools had wired a filter into the wrong input of an AI block. I'd seen on the canvas that the block wasn't connected, but nothing had said so."
 description: "I love building, fixing and improving things, at work and at home, and I can't get enough of it. This is what I made this week."
+linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7538942101779025920/"
 ---
 
 ![A big propeller airliner crossing a navy night sky above moonlit clouds, every window dark but one, where I sit with a little silver robot on the tray table in front of me]({{ "/assets/2026-12-07/hero.jpg" | relative_url }})
