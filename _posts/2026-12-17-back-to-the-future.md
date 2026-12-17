@@ -11,6 +11,7 @@ description: "Want to know what's next in Claude Code? Check my shed. I build th
 subtitle: "Want to know what's next in Claude Code? Check my shed."
 thumbnail: "/assets/2026-12-17-back-to-the-future/hero.jpg"
 excerpt: "I build the tools I need for working with AI agents, and use them every day. A few weeks or months later, Anthropic often releases its own."
+linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7539367943135191040/"
 ---
 
 ![A mid-century travel-poster cartoon split down the middle by a wiggly line. Under a banner saying "Today", in a lamplit garden workshop, I am building a pair of eccentric headphones, with a helicopter rotor on top, laser beams shooting from the ear cups and tools dangling off them, while a little silver robot holds the lamp. Under a banner saying "In three months", a big blue factory bearing Claude's starburst sends rows of identical plain headphones along a conveyor into boxes.]({{ "/assets/2026-12-17-back-to-the-future/hero.jpg" | relative_url }})
