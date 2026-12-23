@@ -14,6 +14,7 @@ also:
 thumbnail: "/assets/2026-12-14/hero.jpg"
 excerpt: "Qwen4 is an open AI model, and I run it on my own MacBook Pro, with no cloud involved. My coding agents share it. One does the work, it sends smaller jobs to others, and another looks in to check it's on track, so there are often two or three long conversations going, all wanting the same model."
 description: "I love building, fixing and improving things, at work and at home, and I can't get enough of it. This is what I made this week."
+linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7541520239403020289/"
 ---
 
 ![A theatre cloakroom with its shelves packed to the ceiling with speech bubbles tied up in string. I stand behind the counter, taking a big bundle from a little silver robot on tiptoe. Two more robots queue with theirs, and one walks off with its bundle back]({{ "/assets/2026-12-14/hero.jpg" | relative_url }})
