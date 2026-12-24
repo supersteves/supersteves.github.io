@@ -46,7 +46,7 @@ It gave me plenty. It said the lines stated feelings I hadn't had, and that they
 
 That depends on who's talking. If the email says openly that Claude wrote it, Claude can have opinions. If it's a draft for me to send, it can't give me any, because I'm the one who's supposed to have had them.
 
-So now it's a rule, in the instructions our agents have for writing messages: no invented feelings or praise, because those are for the sender to give. My agents [draft these posts too]({{ '/how/' | relative_url }}), and it's the same here. Where the record didn't say how something struck me, the draft of this one came back with a question in the gap.
+So now it's a rule, in the instructions our agents have for writing messages: no invented feelings or praise, because those are for the sender to give. My agents [draft these posts too]({{ '/how/' | relative_url }}), and it's the same here. If my agent couldn't find how I'd felt about something, it left a question for me in the draft of this one.
 
 ## Twenty minutes of blank screen on a plane
 
@@ -60,7 +60,7 @@ Back online, I asked Claude to find out about the black screen. It tried OpenCod
 
 It came down to a settings folder that my set-up puts in every project. When OpenCode finds one, it goes online to install a small add-on before it draws anything, unless it already has it. With no internet it keeps trying for a good while, and doesn't say so. So the agent I was using because I had no internet was waiting for the internet.
 
-The way round it was one line in a settings file: `offline=true`. The wifi was off, but it needed telling in writing.
+The way round it was one line in a settings file: `offline=true`.
 
 I asked for all this to be written down _"somewhere I can easily discover and find when I find myself without claude"_. The guide starts with what to do before you leave the ground. It isn't completely cured: when I flew in November there were still a few minutes of blank screen. But then the agent did about an hour's real work, until the battery ran out.
 
