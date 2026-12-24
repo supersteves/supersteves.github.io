@@ -52,6 +52,8 @@ layout: default
 {% assign prev_month = month %}{% endif %}
 {% if post.period == 'month' %}
       <li class="arch-item is-month"><span class="arch-date">Made this month</span><a class="arch-lead" href="{{ post.url | relative_url }}">{{ lead }}</a></li>
+{% elsif post.standalone %}
+      <li class="arch-item"><time class="arch-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b" }}</time><a class="arch-lead" href="{{ post.url | relative_url }}">{{ lead }}</a></li>
 {% else %}{% assign wa = post.week | date: "%-d" %}{% assign wam = post.week | date: "%b" %}{% assign wb = post.date | date: "%-d" %}{% assign wbm = post.date | date: "%b" %}
       <li class="arch-item"><time class="arch-date" datetime="{{ post.date | date_to_xmlschema }}">{{ wa }}{% if wam != wbm %} {{ wam }}{% endif %}–{{ wb }} {{ wbm }}</time><a class="arch-lead" href="{{ post.url | relative_url }}">{{ lead }}</a></li>
 {% endif %}
