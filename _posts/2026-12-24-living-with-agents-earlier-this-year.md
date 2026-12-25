@@ -10,6 +10,7 @@ standfirst: "I started these weekly posts in November, but I'd been working with
 description: "I started these weekly posts in November, but I'd been working with AI agents since January. These four stories are from before the posts began, and they're about what it's like to live with them."
 thumbnail: "/assets/2026-12-24-living-with-agents-earlier-this-year/radio-show.jpg"
 excerpt: "I started these weekly posts in November, but I'd been working with AI agents since January. These four stories are from before the posts began, and they're about what it's like to live with them."
+linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7542147272323551232/"
 ---
 
 ![I'm kneeling on a low garden deck with a curved edge, holding a tape measure. Beside me is a big old wireless whose front opens like a tiny theatre, with a hostess at the microphone and three identical gentlemen in bowler hats waiting to go on]({{ "/assets/2026-12-24-living-with-agents-earlier-this-year/radio-show.jpg" | relative_url }})
