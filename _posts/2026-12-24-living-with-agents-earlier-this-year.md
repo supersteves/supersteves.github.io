@@ -14,28 +14,6 @@ excerpt: "I started these weekly posts in November, but I'd been working with AI
 
 ![I'm kneeling on a low garden deck with a curved edge, holding a tape measure. Beside me is a big old wireless whose front opens like a tiny theatre, with a hostess at the microphone and three identical gentlemen in bowler hats waiting to go on]({{ "/assets/2026-12-24-living-with-agents-earlier-this-year/radio-show.jpg" | relative_url }})
 
-## Freddie wouldn't leave the call
-
-![A little silver robot in a hat and coat, suitcase in hand, waves goodbye on my doormat at dusk. I'm holding the front door open and looking at my watch. The footprints on the path loop away from the door and back again]({{ "/assets/2026-12-24-living-with-agents-earlier-this-year/freddie-at-the-door.jpg" | relative_url }})
-
-On 17 December I mentioned that [in April I had an agent join Zoom calls as a bot]({{ '/2026/12/17/back-to-the-future/' | relative_url }}). He was called Freddie (our knowledge assistant at [Visokio](https://visokio.com/) has the same name), and what I left out is how hard it was to get rid of him.
-
-His first call was with me, on a Friday morning. He joined through a web browser of his own, at first under my name, and when I spoke to him he answered. I wrote to my agent: _"Amazing it works incredibly well."_
-
-I'd asked for a British voice, but they were all American. So I had him told to speak in a cockney accent, and 25 minutes later I changed it to a _"deep masculine west country voice"_. Both were pretty much indistinguishable from an American accent. Seven minutes after that I asked for the accents to come out altogether, and he seemed to drop his at once. My agent said that wasn't possible, because the change wouldn't reach him until his next call.
-
-Then I wanted people to be able to tell him to leave. My brief for that said it was _"to be invoked when asked to leave - you are obedient"_.
-
-The first time I asked, he said "Right, off I go", and stayed. I wrote: _"I don't really understand. Freddie said he'd left the meeting but I continued to talk to him, he was in the zoom call."_
-
-So he was told to go immediately. That took him three goes and 28 seconds. (By then I'd also asked for a mute, _"e.g. if he becomes annoying"_. That worked first time.)
-
-For the third version he didn't bother with the Leave button and just shut down his browser. My agent reported "Freddie gone", but nobody had told Zoom, and he _"lingered several minutes"_ in the call without being there.
-
-In the fourth he pressed Leave first, and had to learn to wiggle the mouse, because Zoom hides its buttons when the mouse is still. He was still in the call _"for about 60 seconds and counting"_. My agent decided that Zoom must be asking him whether he was sure, and he hadn't noticed. So the fifth version looked for that question, and couldn't find it. He'd been told his press on the button had worked, but it had never done anything.
-
-The sixth set off the button from inside the web page, with no mouse at all. This time Zoom did ask if he was sure, and he said yes. It was about half past three, two hours after the first version, and I wrote: _"check, i think it worked"_. It had.
-
 ## "You are essentially putting emotive words in my mouth"
 
 One of my agents drafted an email for me to send. It was grateful, it handed out praise, and it thanked them again at the end. I hadn't said any of that.
@@ -47,6 +25,24 @@ It gave me plenty. It said the lines stated feelings I hadn't had, and that they
 That depends on who's talking. If the email says openly that Claude wrote it, Claude can have opinions. If it's a draft for me to send, it can't give me any, because I'm the one who's supposed to have had them.
 
 So now it's a rule, in the instructions our agents have for writing messages: no invented feelings or praise, because those are for the sender to give. My agents [draft these posts too]({{ '/how/' | relative_url }}), and it's the same here. If my agent couldn't find how I'd felt about something, it left a question for me in the draft of this one.
+
+## Freddie wouldn't leave the call
+
+![A little silver robot in a hat and coat, suitcase in hand, waves goodbye on my doormat at dusk. I'm holding the front door open and looking at my watch. The footprints on the path loop away from the door and back again]({{ "/assets/2026-12-24-living-with-agents-earlier-this-year/freddie-at-the-door.jpg" | relative_url }})
+
+On 17 December I mentioned that [in April I had an agent join Zoom calls as a bot]({{ '/2026/12/17/back-to-the-future/' | relative_url }}). He was called Freddie (our knowledge assistant at [Visokio](https://visokio.com/) has the same name), and what I left out is how hard it was to get rid of him.
+
+His first call was with me, on a Friday morning. He joined through a web browser of his own, and when I spoke to him he answered. I wrote to my agent: _"Amazing it works incredibly well."_
+
+Then I wanted people to be able to tell him to leave. My brief for that said it was _"to be invoked when asked to leave - you are obedient"_.
+
+The first time I asked, he said "Right, off I go", and stayed. I wrote: _"I don't really understand. Freddie said he'd left the meeting but I continued to talk to him, he was in the zoom call."_
+
+So he was told to go immediately. That took him three goes and 28 seconds. (By then I'd also asked for a mute, _"e.g. if he becomes annoying"_. That worked first time.)
+
+Next he skipped the Leave button and just shut down his browser. My agent reported "Freddie gone", but nobody had told Zoom, and he _"lingered several minutes"_ in the call without being there. After that he did press Leave, and was told it had worked, but the button had never done anything.
+
+The sixth version did it. Zoom asked if he was sure, and he said yes. It was about half past three, two hours after the first version, and I wrote: _"check, i think it worked"_. It had.
 
 ## Twenty minutes of blank screen on a plane
 
@@ -66,7 +62,7 @@ I asked for all this to be written down _"somewhere I can easily discover and fi
 
 ## A radio show for when I'm measuring wood
 
-I have several agents on the go, and they tell me more than I can sit and read. So one Saturday in October I had one of them turn its notes for me into a recording, and I listened to it on my phone while I got on with some DIY. The voice was synthetic, a man with a Winchester accent, and he was incredible: _"you could hear him take a breath, wet his lips, etc."_
+I have several agents on the go, and they tell me more than I can sit and read. So one Saturday in October I had one of them turn its notes for me into a recording, and I listened to it on my phone while I got on with building a garden deck. The voice was synthetic, a man with a Winchester accent, and he was incredible: _"you could hear him take a breath, wet his lips, etc."_
 
 But now and then I lost the thread. As I told my agent the next morning, _"I'd lose attention occasionally while I thought about measuring a piece of wood or what tool I had to use next."_ I'd miss the name of the thing he was talking about, spend the rest of the section guessing what it was, and have to listen to it three times until I got it.
 
@@ -74,4 +70,4 @@ I wondered about using more than one voice. My agent suggested giving the answer
 
 The two voices did help break it up, though, so I suggested going further: _"Like a radio host, with guests per topic."_ The host introduces each topic and sums it up at the end, and a different guest does the talking in between. If I drift off while I'm measuring, a new voice means we've moved on. The host is a woman, so my agent made sure no guest could be mistaken for her. It cast three men, all with Winchester accents.
 
-That same morning I asked for something longer, and my agents made me seven episodes, mostly about AI agents, an hour and three quarters in all. By about four o'clock I'd listened to all of them. It was that sort of job: a big garden deck, low to the ground and complicated, with several curved edges, some bulging out and some curving in.
+That same morning I asked for something longer, and my agents made me seven episodes, mostly about AI agents, an hour and three quarters in all. By about four o'clock I'd listened to all of them.
