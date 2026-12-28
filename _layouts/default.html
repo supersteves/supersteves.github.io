@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   {% seo %}
   {% feed_meta %}
+  {% if page.layout == 'post' or page.layout == 'page' %}{% unless page.draft %}{% assign last = page.url | size | minus: 1 %}<link rel="alternate" type="text/markdown" title="Markdown version" href="{{ page.url | slice: 0, last | append: '.md' | absolute_url }}">{% endunless %}{% endif %}
 </head>
 <body class="{% if page.layout == 'post' %}is-post{% elsif page.layout == 'page' %}is-page{% else %}is-home{% endif %}">
 {{ content }}

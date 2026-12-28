@@ -12,6 +12,7 @@ GitHub Pages builds it on every push to `main`, with its own pipeline (the `gith
 - `_layouts/`: `default.html` (the page, with the About line, portrait and a "Friends:" line in the footer) and `post.html` (the strip with the walking figure, the dates as a kicker, the title, the series line, the top picture, then the post). The pieces they share are in `_includes/`.
 - `index.html`: the home page: the "Made this week" cover with the walking figure, the latest week as the cover story, earlier weeks as cards. It reads each post's `dates`, `lead`, `also`, `thumbnail` and `excerpt`, which `publish_site.py` writes into its front matter; a week with no `thumbnail` shows the two robots instead.
 - `assets/style.css`: the whole look (Newsreader throughout, a light-italic reddy-orange title, navy ink and blue links on cream paper); `assets/character/`: the walking figure, the robots and the portrait; `assets/<week>/`: each week's images.
+- `markdown/` and `llms.txt`: for AI agents. Each post, and the how page, is also served as plain Markdown at its address with `.md` in place of the last slash; the page's head links to it and `llms.txt` lists them all. `publish_site.py` writes `markdown/` on every run, so never edit it by hand (after changing `how.md`, run `publish_site.py --markdown`).
 - `_config.yml`: the site's title, address and plugins.
 
 To build it locally, with the same gems GitHub uses: `bundle exec jekyll build --safe` (the site lands in `_site/`), or `bundle exec jekyll serve` to preview at http://localhost:4000.

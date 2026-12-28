@@ -1,0 +1,17 @@
+---
+layout: null
+---
+# {{ site.title }}
+
+> {{ site.description }}
+
+Every post has a Markdown version, linked below: the page's address with `.md` in place of the last slash.
+
+## Posts, newest first
+{% for post in site.posts %}{% unless post.draft %}{% assign last = post.url | size | minus: 1 %}
+- [{{ post.title }}]({{ post.url | slice: 0, last | append: '.md' | absolute_url }}): {% if post.standalone %}{{ post.description }}{% else %}{{ post.lead }}{% if post.also and post.also.size > 0 %}; {{ post.also | join: '; ' }}{% endif %}{% endif %}{% endunless %}{% endfor %}
+
+## About
+
+- [How these posts are made]({{ '/how.md' | absolute_url }})
+- [RSS feed]({{ '/feed.xml' | absolute_url }})
