@@ -13,6 +13,7 @@ also:
 thumbnail: "/assets/2026-12-21/hero.jpg"
 excerpt: "Normally it's Claude that runs out before I do. Over Christmas it was the other way round."
 description: "I love building, fixing and improving things, at work and at home, and I can't get enough of it. This is what I made this week."
+linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7543323367995527168/"
 ---
 
 ![A giant red funnel on a snowy hill, heaped far too high with Christmas presents that little silver robots keep carrying up ladders. Unopened ones pile up under its tiny spout. I kneel with my back to it all, putting a red mohican on a snowman to match mine, and haven't noticed the robot holding out a present]({{ "/assets/2026-12-21/hero.jpg" | relative_url }})
